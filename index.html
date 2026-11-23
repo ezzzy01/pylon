@@ -53,6 +53,8 @@ section{padding:96px 0}
  background:var(--card);color:var(--ink);font:600 15px/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s}
 .btn:hover{background:var(--hover)}
 .btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.ghost{border-color:transparent;background:transparent}
+.btn.ghost:hover{background:var(--hover)}
 .btn.pri:hover{background:var(--accent-h);border-color:var(--accent-h)}
 .btn svg{width:18px;height:18px;flex:none}
 .ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -67,8 +69,6 @@ section{padding:96px 0}
 .shell nav a{padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:600}
 .shell nav a:hover{color:var(--ink);background:var(--hover)}
 .shell .btn{min-height:40px;padding:0 16px;font-size:14px}
-.pf-back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap}
-.pf-back:hover{color:var(--ink);background:var(--hover)}.pf-back .ico{width:16px;height:16px;transform:rotate(180deg)}
 
 /* hero */
 .hero{padding:72px 0 40px;overflow:hidden}
@@ -79,6 +79,7 @@ section{padding:96px 0}
 .hero h1 em{font-style:normal;color:var(--accent-text)}
 .hero .lead{font-size:clamp(17px,2vw,20px)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ctas{width:max-content;max-width:calc(100vw - 48px)}
 .swipe-hint{display:none}
 .facts{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--muted);font-size:14px;font-weight:600}
 .facts span{display:inline-flex;align-items:center;gap:7px}
@@ -255,7 +256,7 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
  .shot{grid-template-columns:1fr}.split{grid-template-columns:1fr}
  .roll{grid-template-columns:1fr 1fr;row-gap:32px}.roll li::after{display:none}
  .plans{grid-template-columns:1fr;max-width:520px}
- .shell nav{display:none}.shell .top-cta{margin-left:auto}.menu-btn{display:grid}.shell .pf-back{display:none}
+ .shell nav{display:none}.shell .top-cta{margin-left:auto}.menu-btn{display:grid}
 }
 @media (max-width:760px){
  section{padding:64px 0}.wrap{padding:0 16px}.hero{padding:40px 0 24px}.hero .wrap{gap:36px}
@@ -298,6 +299,7 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
  <symbol id="mark" viewBox="0 0 48 48"><polygon fill="currentColor" points="5,42 21,42 21,8 10,8"/><polygon fill="currentColor" points="27,42 43,42 38,8 27,8"/><rect style="fill:var(--accent)" x="21" y="20" width="6" height="22"/></symbol>
  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+ <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
@@ -327,7 +329,6 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
 <header class="shell" id="top">
  <div class="wrap">
   <a class="brand" href="#top" aria-label="Pylon AI, back to top"><svg class="mk" aria-hidden="true"><use href="#mark"/></svg><span>Pylon AI</span></a>
-  <a class="pf-back" href="https://ezzzy01.github.io/" aria-label="Back to the portfolio"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Portfolio</a>
   <nav aria-label="Sections">
    <a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
   </nav>
@@ -338,9 +339,9 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
 <dialog id="sheet" aria-label="Menu">
  <div class="sh-head"><span class="brand"><svg class="mk" aria-hidden="true"><use href="#mark"/></svg><span>Pylon AI</span></span><button type="button" class="menu-btn" data-close aria-label="Close menu"><svg class="ico"><use href="#i-x"/></svg></button></div>
  <nav aria-label="Sections">
-  <a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://ezzzy01.github.io/">← Back to portfolio</a>
+  <a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
  </nav>
- <div class="sh-cta"><a class="btn pri" href="#contact">Book a demo</a><a class="btn" href="https://archlinux.taila38d1a.ts.net:8443/sapb1/try">Try the live demo</a></div>
+ <div class="sh-cta"><a class="btn pri" href="#contact">Book a demo</a><a class="btn" href="https://archlinux.taila38d1a.ts.net:8443/sapb1/try">Try the live demo</a><a class="btn" href="https://ezzzy01.github.io/#work"><svg class="ico"><use href="#i-back"/></svg>Back to portfolio</a></div>
 </dialog>
 
 <main>
@@ -354,6 +355,7 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
     <a class="btn pri" href="https://archlinux.taila38d1a.ts.net:8443/sapb1/try"><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-play"/></svg>Try the live demo</a>
     <a class="btn" href="https://archlinux.taila38d1a.ts.net:8443/portal/guest">Open the full app as a guest<svg class="ico"><use href="#i-arrow"/></svg></a>
     <button class="btn vbtn" type="button" data-video><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-play"/></svg>Watch the video <span class="dur">1:32</span></button>
+    <a class="btn ghost" href="https://ezzzy01.github.io/#work"><svg class="ico"><use href="#i-back"/></svg>Back to portfolio</a>
    </div>
    <div class="facts">
     <span><svg class="ico"><use href="#i-check"/></svg>SAP B1 10.0 on SQL Server</span>
@@ -526,6 +528,7 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
     <a class="btn pri" href="mailto:idhamproaqw98@gmail.com?subject=Pylon%20AI%20demo"><svg class="ico"><use href="#i-mail"/></svg>Book a demo</a>
     <a class="btn" href="https://archlinux.taila38d1a.ts.net:8443/sapb1/try">Try the live demo<svg class="ico"><use href="#i-arrow"/></svg></a>
     <button class="btn" type="button" data-video><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-play"/></svg>Watch the video</button>
+    <a class="btn" href="https://ezzzy01.github.io/#work"><svg class="ico"><use href="#i-back"/></svg>Back to portfolio</a>
    </div>
    <p class="mail">Or email <a href="mailto:idhamproaqw98@gmail.com">idhamproaqw98@gmail.com</a></p>
   </div>
