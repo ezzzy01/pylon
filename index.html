@@ -67,6 +67,8 @@ section{padding:96px 0}
 .shell nav a{padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14.5px;font-weight:600}
 .shell nav a:hover{color:var(--ink);background:var(--hover)}
 .shell .btn{min-height:40px;padding:0 16px;font-size:14px}
+.pf-back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;white-space:nowrap}
+.pf-back:hover{color:var(--ink);background:var(--hover)}.pf-back .ico{width:16px;height:16px;transform:rotate(180deg)}
 
 /* hero */
 .hero{padding:72px 0 40px;overflow:hidden}
@@ -253,7 +255,7 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
  .shot{grid-template-columns:1fr}.split{grid-template-columns:1fr}
  .roll{grid-template-columns:1fr 1fr;row-gap:32px}.roll li::after{display:none}
  .plans{grid-template-columns:1fr;max-width:520px}
- .shell nav{display:none}.shell .top-cta{margin-left:auto}.menu-btn{display:grid}
+ .shell nav{display:none}.shell .top-cta{margin-left:auto}.menu-btn{display:grid}.shell .pf-back{display:none}
 }
 @media (max-width:760px){
  section{padding:64px 0}.wrap{padding:0 16px}.hero{padding:40px 0 24px}.hero .wrap{gap:36px}
@@ -325,6 +327,7 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
 <header class="shell" id="top">
  <div class="wrap">
   <a class="brand" href="#top" aria-label="Pylon AI, back to top"><svg class="mk" aria-hidden="true"><use href="#mark"/></svg><span>Pylon AI</span></a>
+  <a class="pf-back" href="https://ezzzy01.github.io/" aria-label="Back to the portfolio"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Portfolio</a>
   <nav aria-label="Sections">
    <a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
   </nav>
@@ -335,7 +338,7 @@ dialog#lb button{position:fixed;top:14px;right:14px;width:44px;height:44px;borde
 <dialog id="sheet" aria-label="Menu">
  <div class="sh-head"><span class="brand"><svg class="mk" aria-hidden="true"><use href="#mark"/></svg><span>Pylon AI</span></span><button type="button" class="menu-btn" data-close aria-label="Close menu"><svg class="ico"><use href="#i-x"/></svg></button></div>
  <nav aria-label="Sections">
-  <a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
+  <a href="#features">Features</a><a href="#screens">Screens</a><a href="#how">How it works</a><a href="#security">Security</a><a href="#plans">Plans</a><a href="#faq">FAQ</a><a href="https://ezzzy01.github.io/">← Back to portfolio</a>
  </nav>
  <div class="sh-cta"><a class="btn pri" href="#contact">Book a demo</a><a class="btn" href="https://archlinux.taila38d1a.ts.net:8443/sapb1/try" target="_blank" rel="noopener">Try the live demo</a></div>
 </dialog>
